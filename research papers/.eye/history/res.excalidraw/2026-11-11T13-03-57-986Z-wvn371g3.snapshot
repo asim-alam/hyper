@@ -1,0 +1,114 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "http://127.0.0.1:3011",
+  "elements": [
+    {
+      "id": "0i_DoKGimD1PIUR67FBRt",
+      "type": "freedraw",
+      "x": 535.5,
+      "y": 217.04296875,
+      "width": 1.359375,
+      "height": 1.6640625,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a3",
+      "roundness": null,
+      "seed": 1011429481,
+      "version": 15,
+      "versionNonce": 775124841,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1794402230594,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -0.09375,
+          -0.15625
+        ],
+        [
+          -0.46875,
+          -0.68359375
+        ],
+        [
+          -0.75,
+          -0.94921875
+        ],
+        [
+          -1.265625,
+          -1.23828125
+        ],
+        [
+          -1.359375,
+          -1.29296875
+        ],
+        [
+          -1.3125,
+          -1.1328125
+        ],
+        [
+          -1.171875,
+          -0.84375
+        ],
+        [
+          -1.03125,
+          -0.44921875
+        ],
+        [
+          -0.796875,
+          -0.02734375
+        ],
+        [
+          -0.65625,
+          0.23828125
+        ],
+        [
+          -0.5625,
+          0.37109375
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pressures": [
+        0,
+        0.0235904473811388,
+        0.10159456729888916,
+        0.18236057460308075,
+        0.2675516903400421,
+        0.28056764602661133,
+        0.27653926610946655,
+        0.24074159562587738,
+        0.14726482331752777,
+        0.050156403332948685,
+        0.013031205162405968,
+        0.000015259021893143654,
+        0
+      ],
+      "simulatePressure": false,
+      "lastCommittedPoint": null
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#f5faff",
+    "theme": "dark"
+  },
+  "files": {}
+}
